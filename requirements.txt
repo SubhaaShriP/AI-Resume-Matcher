@@ -1,0 +1,41 @@
+# AI-Based Resume Screening & Candidate Matching System
+# Complete dependencies for local execution and Streamlit Community Cloud
+
+# Web framework
+streamlit>=1.35.0
+
+# Data processing
+pandas>=2.1.0
+numpy>=1.26.0
+
+# NLP & Machine Learning
+nltk>=3.8.1
+scikit-learn>=1.4.0
+
+# Semantic matching (Sentence-BERT)
+sentence-transformers>=2.7.0
+torch>=2.1.0
+
+# Explainability (optional model-based SHAP explanations)
+shap>=0.45.0
+
+# Resume parsing
+PyMuPDF>=1.24.0
+pdfplumber>=0.11.0
+python-docx>=1.1.0
+
+# Visualizations
+plotly>=5.20.0
+
+# PDF Report generation
+reportlab>=4.1.0
+
+# Database connectivity (MySQL-compatible production database)
+PyMySQL>=1.1.0
+SQLAlchemy>=2.0.29
+
+# Optional Gemini API integration (Interview Question Generator only)
+google-genai>=0.3.0
+
+# Environment configuration
+python-dotenv>=1.0.1
